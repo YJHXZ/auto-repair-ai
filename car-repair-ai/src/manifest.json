@@ -1,0 +1,12 @@
+{
+  "name": "汽修AI智能问答",
+  "appid": "__UNI__CARREPAIR",
+  "description": "汽修AI智能问答小程序",
+  "uniStatistics": { "enable": false },
+  "h5": {
+    "title": "汽修AI智能问答",
+    "router": {
+      "mode": "hash"
+    }
+  }
+}

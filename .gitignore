@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.db
+*.sqlite3
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+dist/
+unpackage/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment (keep .env.example)
+.env
+!.env.example
+*.local
+
+# Logs
+*.log
+
+# Debug & test scripts
+debug_*.py
+diag*.log
+diag*.py
+test_*.py
+check_db.py
+gen_icons.py
+test_*.txt
+
+# Bytecode
+*.pyc
+*.pyo
+__pycache__/
+
+# Miniapp build artifacts
+.hbuilderx/

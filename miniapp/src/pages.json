@@ -1,0 +1,42 @@
+{
+  "easycom": {
+    "autoscan": true
+  },
+  "pages": [
+    { "path": "pages/index/index" },
+    { "path": "pages/workorder/workorder" },
+    { "path": "pages/history/history" },
+    { "path": "pages/review/review" }
+  ],
+  "tabBar": {
+    "color": "#909399",
+    "selectedColor": "#409EFF",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "智能问答"
+      },
+      {
+        "pagePath": "pages/workorder/workorder",
+        "text": "我的工单"
+      },
+      {
+        "pagePath": "pages/history/history",
+        "text": "咨询历史"
+      },
+      {
+        "pagePath": "pages/review/review",
+        "text": "评价"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTitleText": "汽修AI",
+    "navigationBarTextStyle": "white",
+    "navigationBarBackgroundColor": "#409EFF",
+    "backgroundColor": "#F5F5F5"
+  },
+  "subPackages": []
+}

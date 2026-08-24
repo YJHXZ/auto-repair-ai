@@ -1,0 +1,15 @@
+{
+  "easycom": { "autoscan": true },
+  "pages": [
+    { "path": "pages/index/index" },
+    { "path": "pages/workorder/workorder" },
+    { "path": "pages/history/history" },
+    { "path": "pages/review/review" }
+  ],
+  "globalStyle": {
+    "navigationBarTitleText": "汽修AI",
+    "navigationBarTextStyle": "white",
+    "navigationBarBackgroundColor": "#409EFF",
+    "backgroundColor": "#F5F5F5"
+  }
+}
