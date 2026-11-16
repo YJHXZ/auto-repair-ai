@@ -1,5 +1,5 @@
 """
-系统配置 — 使用基于文件位置的绝对路径
+系统配置 — 兼容新旧环境变量名，支持本地原型开发
 敏感信息从环境变量读取，避免硬编码
 """
 import os
@@ -18,11 +18,17 @@ PORT = int(os.environ.get("PORT", "8000"))
 CORS_ORIGINS = ["*"]
 
 # ========================
-# 百度千帆 / ERNIE API 配置（从环境变量读取）
+# 百度千帆 / ERNIE API 配置（兼容新旧变量名）
 # ========================
 
-ERNIE_ACCESS_KEY = os.environ.get("ERNIE_ACCESS_KEY", "")
-ERNIE_SECRET_KEY = os.environ.get("ERNIE_SECRET_KEY", "")
+ERNIE_ACCESS_KEY = (
+    os.environ.get("ERNIE_ACCESS_KEY")
+    or os.environ.get("QIANFAN_ACCESS_KEY", "")
+)
+ERNIE_SECRET_KEY = (
+    os.environ.get("ERNIE_SECRET_KEY")
+    or os.environ.get("QIANFAN_SECRET_KEY", "")
+)
 ERNIE_MODEL = os.environ.get("ERNIE_MODEL", "ernie-3.5-8k")
 
 SENSENOVA_API_KEY = os.environ.get("SENSENOVA_API_KEY", "")
